@@ -1,0 +1,103 @@
+python agent.py --destination "Paris, France" --days 5 --budget 5000 --interests "art, wine, architecture"
+
+✈️  Planning 5-day trip to Paris, France (Budget: $5000.0)
+
+============================================================
+🗺️  TRAVEL ITINERARY
+============================================================
+**5-Day Paris Trip Budget Breakdown**
+
+**Total Budget: $5000.00**
+
+**Day 1: Arrival and Exploring Le Marais**
+- **Flights**: Approx. $1,200 (round trip from major US cities)
+- **Transportation (Taxi)**: $60 from Charles de Gaulle Airport to hotel
+- **Accommodation**: $400 (1 night at a mid-range hotel in Le Marais)
+- **Lunch**: $30 at Chez Janou
+- **Activities**: 
+  - Picasso Museum: $15
+- **Dinner**: $50 at Le Mary Celeste
+- **Evening Drinks**: $20 at Le Baron Rouge
+
+**Day 1 Total**: $1,865
+
+---
+
+**Day 2: Art and Architecture in the Heart of Paris**
+- **Breakfast**: $20 at Café de Flore
+- **Accommodation**: $400 (2nd night)
+- **Activities**: 
+  - Louvre Museum: $20
+  - Sainte-Chapelle: $12
+- **Lunch**: $40 at Le Fumoir
+- **Dinner**: $50 at Le Relais de l’Entrecôte
+- **Evening Stroll**: Free
+
+**Day 2 Total**: $572
+
+---
+
+**Day 3: Montmartre and Wine Tasting**
+- **Breakfast**: $10 at Du Pain et des Idées
+- **Accommodation**: $400 (3rd night)
+- **Activities**: 
+  - Sacré-Cœur: Free
+  - Musée de l'Orangerie: $12
+- **Lunch**: $30 at Le Consulat
+- **Wine Tasting**: $80 at O Château
+- **Dinner**: $60 at Le Moulin de la Galette
+
+**Day 3 Total**: $602
+
+---
+
+**Day 4: Day Trip to Versailles**
+- **Breakfast**: $15 at nearby café
+- **Accommodation**: $400 (4th night)
+- **Transportation**: $10 (RER C train round trip)
+- **Activities**: 
+  - Palace of Versailles: $20
+- **Lunch**: $35 at La Petite Venise
+- **Dinner**: $80 at Le Train Bleu
+- **Evening Cruise**: $30 with Bateaux Parisiens
+
+**Day 4 Total**: $620
+
+---
+
+**Day 5: Musée d'Orsay and Departure**
+- **Breakfast**: $25 at Angelina
+- **Accommodation**: $400 (5th night)
+- **Activities**: 
+  - Musée d'Orsay: $16
+- **Lunch**: $40 at Le Musée
+- **Shopping**: $300 at Galeries Lafayette
+- **Dinner**: $30 at Café des Deux Moulins
+- **Transportation (Taxi)**: $60 to Charles de Gaulle Airport
+
+**Day 5 Total**: $901
+
+---
+
+**Overall Budget Summary**:
+- **Flights**: $1,200
+- **Accommodation**: $2,000 (5 nights)
+- **Meals**: $800
+- **Activities**: $180
+- **Transportation**: $200
+- **Wine Tasting**: $80
+- **Miscellaneous (shopping/souvenirs)**: $300
+
+**Total Estimated Cost**: $5,000
+
+---
+
+**Money-Saving Tips**:
+1. **Accommodation**: Consider staying in budget hotels or hostels to save on lodging costs.
+2. **Meals**: Opt for lunch specials or street food to experience local cuisine at lower prices.
+3. **Transportation**: Use the Metro and walking to get around instead of taxis.
+4. **Attractions**: Look for city passes that offer discounts on multiple attractions.
+
+**Budget Flag**: The budget is tight but manageable with careful planning. If you find costs exceeding estimates, consider reducing the number of meals at upscale restaurants or limiting shopping expenses.
+
+This itinerary provides a well-rounded experience of Paris, balancing luxury and loca
